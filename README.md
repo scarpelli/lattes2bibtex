@@ -33,13 +33,6 @@ Conversor de Currículo Lattes (XML) para BibTeX, pensado para importação no O
 4. Copie ou baixe o arquivo `.bib` gerado
 5. No ORCID, vá em *Works → Add → Import BibTeX*
 
-## Deploy no GitHub Pages
-
-1. Faça fork ou clone deste repositório
-2. Vá em *Settings → Pages*
-3. Em *Source*, selecione `main` branch e pasta `/ (root)`
-4. O site estará disponível em `https://seu-usuario.github.io/lattes2bibtex/`
-
 ## Privacidade
 
 Todo o processamento é feito **localmente no navegador**. Nenhum dado é enviado a servidores externos.
@@ -48,6 +41,3 @@ Todo o processamento é feito **localmente no navegador**. Nenhum dado é enviad
 
 Veja a seção "Limitações e campos suportados" na própria aplicação para detalhes completos.
 
-## Licença
-
-MIT
