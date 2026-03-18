@@ -1,0 +1,33 @@
+# Watermelon Sorbet - https://coolors.co/ef476f-ffd166-06d6a0-118ab2-073b4c
+
+- CSV
+
+ef476f,ffd166,06d6a0,118ab2,073b4c
+
+- With #
+
+#ef476f, #ffd166, #06d6a0, #118ab2, #073b4c
+
+- Array
+
+["ef476f","ffd166","06d6a0","118ab2","073b4c"]
+
+- Object
+
+{"Bubblegum Pink":"ef476f","Golden Pollen":"ffd166","Emerald":"06d6a0","Ocean Blue":"118ab2","Dark Teal":"073b4c"}
+
+- CSS Variables (as used in the project)
+
+:root {
+  --pink:        #ef476f;
+  --pink-bg:     #fde8ed;
+  --golden:      #ffd166;
+  --golden-bg:   #fff8e6;
+  --emerald:     #06d6a0;
+  --emerald-bg:  #e6faf3;
+  --ocean:       #118ab2;
+  --ocean-light: #1a9fc4;
+  --ocean-bg:    #e8f6fa;
+  --teal:        #073b4c;
+  --teal-mid:    #0d5368;
+}
