@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade · Lattes2BibTeX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --pink: #ef476f; --pink-bg: #fde8ed;
+      --golden: #ffd166; --golden-bg: #fff8e6;
+      --emerald: #06d6a0; --emerald-bg: #e6faf3;
+      --ocean: #118ab2; --ocean-light: #1a9fc4; --ocean-bg: #e8f6fa;
+      --teal: #073b4c; --teal-mid: #0d5368;
+      --gray-50: #f7fafc; --gray-100: #edf2f7; --gray-200: #e2e8f0;
+      --gray-300: #cbd5e0; --gray-400: #a0aec0; --gray-500: #718096;
+      --gray-600: #4a5568; --gray-700: #2d3748; --gray-900: #073b4c;
+      --radius: 12px;
+      --shadow: 0 1px 4px rgba(7,59,76,.08), 0 1px 2px rgba(7,59,76,.05);
+    }
+    html { font-size: 16px; scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--gray-900); background: var(--gray-50); line-height: 1.7; min-height: 100vh;
+      display: flex; flex-direction: column;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, var(--teal) 0%, var(--teal-mid) 60%, #0e6a87 100%);
+      padding: 2.5rem 0;
+      position: relative; overflow: hidden;
+    }
+    header::before {
+      content: ''; position: absolute; top: -30px; right: -50px;
+      width: 200px; height: 200px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(17,138,178,.3) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    header::after {
+      content: ''; position: absolute; bottom: -40px; left: -30px;
+      width: 160px; height: 160px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(6,214,160,.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    header .container { display: flex; align-items: center; gap: .85rem; position: relative; z-index: 1; }
+    header a {
+      color: var(--emerald); text-decoration: none; font-size: .85rem; font-weight: 500;
+      display: inline-flex; align-items: center; gap: .3rem; transition: color .15s;
+    }
+    header a:hover { color: #fff; }
+    header h1 { font-size: 1.35rem; font-weight: 700; color: #fff; }
+    .header-bar { display: flex; height: 4px; }
+    .header-bar span { flex: 1; }
+    .header-bar span:nth-child(1) { background: var(--pink); }
+    .header-bar span:nth-child(2) { background: var(--golden); }
+    .header-bar span:nth-child(3) { background: var(--emerald); }
+    .header-bar span:nth-child(4) { background: var(--ocean); }
+    .header-bar span:nth-child(5) { background: var(--teal); }
+
+    main { flex: 1; padding: 3.5rem 0 4rem; max-width: 740px; margin: 0 auto; width: 100%; padding-left: 1.5rem; padding-right: 1.5rem; }
+    h2 { font-size: 1rem; font-weight: 600; color: var(--gray-700); margin: 2rem 0 .6rem; }
+    h2:first-of-type { margin-top: 0; }
+    p, li { font-size: .9rem; color: var(--gray-500); margin-bottom: .6rem; line-height: 1.7; }
+    ul { padding-left: 1.4rem; margin-bottom: .85rem; }
+    li { margin-bottom: .35rem; }
+    a { color: var(--ocean); }
+    a:hover { color: var(--ocean-light); }
+    strong { color: var(--gray-700); }
+    .meta { font-size: .8rem; color: var(--gray-400); margin-bottom: 2.25rem; }
+    .highlight {
+      background: var(--ocean-bg); border: 1px solid rgba(17,138,178,.2);
+      border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 0 0 1.5rem;
+    }
+    .highlight p { color: var(--ocean); margin-bottom: 0; font-weight: 500; }
+
+    /* Footer */
+    footer {
+      background: var(--teal); padding: 2rem 0; text-align: center;
+      color: rgba(255,255,255,.5); font-size: .8rem;
+    }
+    footer a { color: var(--emerald); text-decoration: none; transition: color .15s; }
+    footer a:hover { color: #fff; }
+    .footer-links { display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap; margin-top: .5rem; }
+    .footer-sep { color: rgba(255,255,255,.2); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html">← Voltar</a>
+      <h1>Política de Privacidade</h1>
+    </div>
+  </header>
+  <div class="header-bar">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main>
+    <p class="meta">Última atualização: 18 de março de 2026</p>
+
+    <div class="highlight">
+      <p>O Lattes2BibTeX processa seus dados inteiramente no navegador. Nenhuma informação pessoal é enviada, armazenada ou coletada por nossos servidores.</p>
+    </div>
+
+    <h2>1. Dados Processados</h2>
+    <p>Ao utilizar a Ferramenta, o arquivo XML do Currículo Lattes enviado por você é processado exclusivamente no seu navegador (client-side). Os dados contidos neste arquivo podem incluir:</p>
+    <ul>
+      <li>Nome completo e nome para citação;</li>
+      <li>Produções bibliográficas (artigos, livros, trabalhos em eventos, etc.);</li>
+      <li>Informações de formação acadêmica;</li>
+      <li>Identificadores (Lattes ID).</li>
+    </ul>
+
+    <h2>2. Como os Dados São Tratados</h2>
+    <ul>
+      <li><strong>Processamento local:</strong> Todo o processamento do XML ocorre no JavaScript do seu navegador. Nenhum dado é transmitido para servidores;</li>
+      <li><strong>Sem armazenamento:</strong> Os dados não são armazenados em cookies, localStorage, bancos de dados ou qualquer outro mecanismo de persistência;</li>
+      <li><strong>Sem rastreamento:</strong> A Ferramenta não utiliza cookies de rastreamento, analytics ou serviços de terceiros que coletem dados dos usuários;</li>
+      <li><strong>Sem compartilhamento:</strong> Nenhum dado é compartilhado com terceiros.</li>
+    </ul>
+
+    <h2>3. Dados Coletados</h2>
+    <p>O Lattes2BibTeX <strong>não coleta</strong> nenhum dado pessoal. Especificamente:</p>
+    <ul>
+      <li>Não coletamos endereço IP;</li>
+      <li>Não utilizamos cookies;</li>
+      <li>Não realizamos analytics;</li>
+      <li>Não armazenamos arquivos enviados;</li>
+      <li>Não mantemos registros de uso (logs).</li>
+    </ul>
+
+    <h2>4. Serviços de Terceiros</h2>
+    <p>A Ferramenta utiliza exclusivamente:</p>
+    <ul>
+      <li><strong>Google Fonts:</strong> Para carregar a fonte Inter. Consulte a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> para informações sobre como o Google trata dados relacionados ao serviço de fontes;</li>
+      <li><strong>GitHub Pages:</strong> Para hospedagem do site. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Política de Privacidade do GitHub</a>.</li>
+    </ul>
+
+    <h2>5. Segurança</h2>
+    <p>Como nenhum dado é transmitido ou armazenado por nós, não existem riscos de vazamento de dados por parte da Ferramenta. Recomendamos, porém, que o usuário tome precauções ao manipular seu arquivo XML do Lattes, que pode conter informações pessoais sensíveis.</p>
+
+    <h2>6. Direitos do Usuário</h2>
+    <p>Dado que nenhum dado pessoal é coletado ou armazenado, não há dados para solicitar acesso, correção ou exclusão. O usuário tem total controle sobre seus dados a todo momento.</p>
+
+    <h2>7. Alterações nesta Política</h2>
+    <p>Esta política pode ser atualizada periodicamente. Alterações relevantes serão indicadas pela atualização da data no topo desta página.</p>
+
+    <h2>8. Contato</h2>
+    <p>Para dúvidas ou sugestões sobre esta Política de Privacidade, entre em contato pelo e-mail <a href="mailto:lattes2bibtex@gmail.com">lattes2bibtex@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>Lattes2BibTeX — Processamento 100% local no seu navegador</div>
+      <div class="footer-links">
+        <a href="mailto:lattes2bibtex@gmail.com">Feedback</a>
+        <span class="footer-sep">·</span>
+        <a href="termos.html">Termos de Uso</a>
+        <span class="footer-sep">·</span>
+        <a href="privacidade.html">Privacidade</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
