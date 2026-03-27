@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    /* ===== Reset & Base ===== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -50,10 +49,8 @@
       flex-direction: column;
     }
 
-    /* ===== Layout ===== */
     .container { max-width: 960px; margin: 0 auto; padding: 0 2rem; }
 
-    /* ===== HEADER ===== */
     header {
       background: linear-gradient(135deg, var(--teal) 0%, var(--teal-mid) 60%, #0e6a87 100%);
       padding: 3.5rem 0 4rem;
@@ -124,7 +121,6 @@
       margin-right: auto;
     }
 
-    /* Colorful bar under header */
     .header-bar { display: flex; height: 4px; }
     .header-bar span { flex: 1; }
     .header-bar span:nth-child(1) { background: var(--pink); }
@@ -133,8 +129,6 @@
     .header-bar span:nth-child(4) { background: var(--ocean); }
     .header-bar span:nth-child(5) { background: var(--teal); }
 
-    /* FIX 2: main was using class="container" which sets padding:0 2rem,
-       overriding the vertical padding. Now main owns all its padding directly. */
     main {
       padding: 3.5rem 2rem 4.5rem;
       flex: 1;
@@ -174,7 +168,6 @@
     .footer-links { display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap; margin-top: .5rem; }
     .footer-sep { color: rgba(255,255,255,.2); }
 
-    /* ===== Card ===== */
     .card {
       background: white;
       border: 1px solid var(--gray-200);
@@ -183,7 +176,6 @@
       box-shadow: var(--shadow);
     }
 
-    /* ===== Drop Zone ===== */
     .dropzone {
       border: 2px dashed var(--gray-300);
       border-radius: var(--radius);
@@ -228,7 +220,6 @@
     }
     .dropzone input { display: none; }
 
-    /* ===== Options ===== */
     .options-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -265,7 +256,6 @@
     .badge-green  { background: var(--emerald-bg); color: #049a74; }
     .badge-amber  { background: var(--golden-bg);  color: #a87000; }
 
-    /* ===== Info Banner ===== */
     .info-banner {
       display: flex;
       gap: .85rem;
@@ -302,7 +292,6 @@
     .stat-chip.primary { background: var(--ocean-bg); color: var(--ocean); }
     .stat-chip.primary strong { color: var(--ocean); }
 
-    /* ===== Output ===== */
     .output-area {
       position: relative;
       background: var(--teal);
@@ -366,7 +355,6 @@
     .output-code::-webkit-scrollbar { width: 6px; }
     .output-code::-webkit-scrollbar-thumb { background: rgba(255,255,255,.15); border-radius: 3px; }
 
-    /* ===== Limitations ===== */
     .limitations { margin-top: 1rem; }
     .limitations summary {
       cursor: pointer;
@@ -439,7 +427,6 @@
     .lim-note-content ul { padding-left: 1.3rem; margin-top: .3rem; }
     .lim-note-content li { margin-bottom: .3rem; }
 
-    /* ===== Utility ===== */
     .hidden { display: none !important; }
     .mt-1 { margin-top: .5rem; }
     .mt-2 { margin-top: 1.25rem; }
@@ -474,7 +461,6 @@
 </head>
 <body>
 
-  <!-- ===== HEADER ===== -->
   <header>
     <div class="container header-inner">
       <h1>Lattes <span class="arrow">&#8594;</span> <span class="highlight">BibTeX</span></h1>
@@ -485,12 +471,9 @@
     <span></span><span></span><span></span><span></span><span></span>
   </div>
 
-  <!-- ===== MAIN =====
-       FIX 2: removed class="container" — main now handles its own padding
-       (padding: 3.5rem 2rem 4.5rem) so the top spacing is no longer zeroed out. -->
+
   <main>
 
-    <!-- Upload -->
     <section id="sec-upload">
       <div class="dropzone" id="dropzone">
         <div class="dropzone-icon">
@@ -509,7 +492,6 @@
       </div>
     </section>
 
-    <!-- Error -->
     <section id="sec-error" class="hidden">
       <div class="info-banner info-red">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
@@ -517,7 +499,6 @@
       </div>
     </section>
 
-    <!-- Options -->
     <section id="sec-options" class="hidden fade-in">
       <h2>Tipos de produção</h2>
       <div class="card">
@@ -540,7 +521,6 @@
       </div>
     </section>
 
-    <!-- Results -->
     <section id="sec-results" class="hidden fade-in">
       <h2>Resultado</h2>
       <div id="stats" class="card" style="margin-bottom:1.25rem"></div>
@@ -565,7 +545,6 @@
       </div>
     </section>
 
-    <!-- Limitations -->
     <section>
       <details class="limitations card" id="sec-limitations">
         <summary>Limitações e campos suportados</summary>
@@ -651,7 +630,6 @@
 
   </main>
 
-  <!-- ===== FOOTER ===== -->
   <footer>
     <div class="container">
       <div>Lattes2BibTeX — Processamento 100% local no seu navegador</div>
@@ -665,7 +643,6 @@
     </div>
   </footer>
 
-  <!-- ===== SCRIPT (logic unchanged) ===== -->
   <script>
   (function() {
     'use strict';
